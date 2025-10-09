@@ -1,8 +1,1 @@
-[build]
-  command = "npm run build"
-  publish = ".next"
-
-[[redirects]]
-  from = "/*"
-  to = "/index.html"
-  status = 200
+# Netlify will automatically detect Next.js and use the appropriate runtime

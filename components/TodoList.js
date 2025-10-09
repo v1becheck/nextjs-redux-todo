@@ -31,7 +31,7 @@ const TodoList = () => {
           onChange={(e) => setInputEvent(e.target.value)}
           onKeyDown={handleKeyDown}
           value={inputEvent}
-          placeholder='Add new todo'
+          placeholder='Add a new todo'
           className='pl-4 p-3 border-2 border-orange-200 w-full max-w-sm sm:w-96 rounded-md outline-orange-200'
         />
       </div>
